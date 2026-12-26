@@ -1,0 +1,30 @@
+{
+  "name": "kigo-cloud",
+  "version": "1.7.0",
+  "description": "Work with your Kigo.Cloud account: invoices, offers, stock, payments, e-invoices, vehicle service and online booking for companies in Croatia.",
+  "author": {
+    "name": "Symmetria d.o.o."
+  },
+  "homepage": "https://www.kigocloud.com",
+  "repository": "https://github.com/symmetria-doo/kigocloud-ai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "invoicing",
+    "fiscalization",
+    "e-invoice",
+    "retail",
+    "stock",
+    "inventory",
+    "vehicle service",
+    "booking",
+    "Croatia",
+    "accounting"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": {
+    "kigo-cloud": {
+      "url": "https://app.kigo.cloud/mcp"
+    }
+  }
+}

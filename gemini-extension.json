@@ -1,0 +1,10 @@
+{
+  "name": "kigo-cloud",
+  "version": "1.7.0",
+  "description": "Work with your Kigo.Cloud account: invoices, offers, stock, payments, e-invoices, vehicle service and online booking for companies in Croatia.",
+  "mcpServers": {
+    "kigo-cloud": {
+      "httpUrl": "https://app.kigo.cloud/mcp"
+    }
+  }
+}
