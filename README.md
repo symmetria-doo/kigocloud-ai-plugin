@@ -25,7 +25,8 @@ revoked there.
 - `potrazivanja-i-obveze`: who owes the company and whom it owes
 - `uplate-s-izvoda`: payments from the bank statements to pair with invoices
 
-Each change or e-mail waits for your yes.
+The skills tell the assistant to ask you before each change or e-mail. Whether it asks every time depends on the
+assistant. To rule out changes, allow read only access.
 
 ## What it sends and fetches
 
@@ -36,10 +37,10 @@ bookings and the rest). The plugin runs no code on your computer.
 With a key that may issue invoices the connector also issues an invoice, new or from an existing offer, and cancels it in
 full or in part. The assistant asks which employee issues it (the PIN in Kigo.Cloud, a mark of the employee and not a
 password). These
-are fiscal documents that can not be changed afterwards, so the assistant asks for your yes first. With a key that
-may send e-invoices it also sends an issued invoice as an e-invoice, after your yes as well. With a key that may
-confirm payments it connects a payment from a bank statement to the invoice Kigo suggests, after your yes too.
-In Potrazivanja i obveze it also does, after your yes, what the screens of the module do: it records a payment by
+are fiscal documents that can not be changed afterwards, so the skill tells the assistant to ask for your yes first. With a key that
+may send e-invoices it also sends an issued invoice as an e-invoice. With a key that may
+confirm payments it connects a payment from a bank statement to the invoice Kigo suggests.
+In Potrazivanja i obveze it also does what the screens of the module do: it records a payment by
 hand, uses a credit note or a prepayment, marks invoices done, makes a compensation, sends the IOS, leaves an
 invoice out of reminders, enters a supplier invoice and connects a payment out, as far as the key and the package
 allow. Advances are not made
